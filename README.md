@@ -1,2 +1,1 @@
-﻿# Proyecto_Clinica
-# POO-proyecto
+﻿# POO-proyecto
