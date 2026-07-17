@@ -10,7 +10,11 @@ public class AdministradorServicio implements InterfazServicio<Administrador>{
 
     public AdministradorServicio(AdministradorDAO administradorDAO) {
         this.administradorDAO = administradorDAO;
+<<<<<<< HEAD
     }
+=======
+    } 
+>>>>>>> modelo
 
     @Override
     public Administrador buscar(Integer id) {

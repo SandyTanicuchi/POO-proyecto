@@ -1,11 +1,12 @@
 package com.example.demo1.modelo.dao;
 
+import java.util.List;
+
 import com.example.demo1.modelo.clases.Administrador;
+
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityNotFoundException;
 import jakarta.persistence.TypedQuery;
-
-import java.util.List;
 
 public class AdministradorDAO implements InterfazDAO<Administrador> {
     private EntityManager em;
@@ -26,7 +27,7 @@ public class AdministradorDAO implements InterfazDAO<Administrador> {
             }
             return administrador;
         } catch (Exception e) {
-            throw new RuntimeException("Error al buscar el paciente: " + e.getMessage(), e);
+            throw new RuntimeException("Error al buscar el administrador: " + e.getMessage(), e);
         }
     }
 
