@@ -1,5 +1,5 @@
 package com.example.demo1.controlador;
-
+import javafx.scene.control.TableView;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
@@ -29,6 +29,7 @@ public class CitasController implements Initializable {
 
     @Override
     public void initialize(URL url, ResourceBundle rb) {
+        tablaCitas.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY);
         // Cargar estados
         comboEstado.setItems(FXCollections.observableArrayList(
                 "Pendiente", "Confirmada", "Cancelada", "Completada"

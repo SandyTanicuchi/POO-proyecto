@@ -44,6 +44,30 @@
     -fx-background-color: #FFFFFF;
 }
 
+/* ---- TEXTAREA (Descripción/Motivo) ---- */
+.text-area {
+    -fx-font-size: 14px;
+    -fx-background-color: #F4F8FB;
+    -fx-border-color: #D5E3EC;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.text-area .content {
+    -fx-background-color: #F4F8FB;
+    -fx-border-color: transparent;
+    -fx-background-radius: 6;
+}
+
+.text-area:focused {
+    -fx-border-color: #2B5DB8;
+    -fx-border-width: 2;
+}
+
+.text-area:focused .content {
+    -fx-background-color: #FFFFFF;
+}
+
 /* ---- BOTONES ---- */
 .botones {
     -fx-background-color: #FFFFFF;
